@@ -14,11 +14,11 @@ Uygulama temel olarak; karıncaların feromon yoluyla iletişim kurarak besin bu
 ---
 
 ## 👥 Proje Ekibi
-* **Güven Harun Yavuz**: Karınca ve kertenkele mekanikleri, evrimsel algoritma tasarımı.
-* **Zeynep Yamaç**: Tırtıl davranışları ve başkalaşım süreci.
-* **Meryem Betül Dizdar**: Örümcek mekanikleri ve av-avcı etkileşimi.
-* **Enes İnançlı**: Arı davranışları, polenleme ve bal yapımı süreçleri.
-* **Berra Yörüsün**: Kuş mekanikleri ve kuş-kertenkele ilişkisi.
+* **Güven Harun Yavuz**:
+* **Zeynep Yamaç**:
+* **Meryem Betül Dizdar**:
+* **Enes İnançlı**: 
+* **Berra Yörüsün**:
 
 ---
 
