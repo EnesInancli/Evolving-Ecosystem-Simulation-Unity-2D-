@@ -37,7 +37,7 @@ Karıncalar, feromonlar aracılığıyla haberleşerek besine giden en kısa yol
 
 ### 🐝 Arılar, 🐛 Tırtıllar ve 🦅 Kuşlar
 
-| Arı (Böcek Mekaniği) | Tırtıl (Böcek Mekaniği) | Kuş (Kuş Mekaniği) |
+| Arı | Tırtıl | Kuş |
 | :---: | :---: | :---: |
 | <img src="images/bee.png" width="250"> | <img src="images/caterpillar.png" width="250"> | <img src="images/bird.png" width="250"> |
 | Görüş alanındaki çiçekleri algılayıp polen toplar ve kovana taşır. | Şeker toplayarak enerji biriktirir ve yeterli olgunlukta kozaya girer. | Kertenkeleleri hedef alır, avladığında hızlanarak yuvasına götürür. |
@@ -46,7 +46,7 @@ Karıncalar, feromonlar aracılığıyla haberleşerek besine giden en kısa yol
 
 ### 🕷️ Örümcekler ve 🦎 Kertenkeleler
 
-| Örümcek (Böcek Mekaniği) | Kertenkele (Sürüngen Mekaniği) |
+| Örümcek | Kertenkele |
 | :---: | :---: |
 | <img src="images/spider.png" width="300"> | <img src="images/lizard.png" width="300"> |
 | Pusu kuran yer avcısıdır; alanına giren karınca veya tırtılları tüketir. | Böceklerle beslenirken, kuşlardan kaçmak için manevralar yapar. |
