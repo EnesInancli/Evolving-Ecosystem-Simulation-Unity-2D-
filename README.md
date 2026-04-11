@@ -28,7 +28,6 @@ Uygulama temel olarak; karıncaların feromon yoluyla iletişim kurarak besin bu
 Karıncalar, feromonlar aracılığıyla haberleşerek besine giden en kısa yolu bulur ve organize olurlar.
 
 ![Karınca Simülasyonu](images/ant.png)
-*Böcek mekaniği*
 
 * **İşçi Karıncalar:** Sürekli besin arar, feromon izleri bırakır ve buldukları kaynakları yuvaya taşır.
 * **Kraliçe Karınca:** Koloninin merkezidir; yuvadaki şeker durumuna göre larva doğurarak koloniyi büyütür.
@@ -37,31 +36,26 @@ Karıncalar, feromonlar aracılığıyla haberleşerek besine giden en kısa yol
 Görüş alanlarındaki çiçekleri algılayıp polen toplarlar. Polen yüklenen arının sprite'ı değişir ve bal üretimi için kovanına geri döner.
 
 ![Arı Görseli](images/bee.png)
-*Böcek mekaniği*
 
 ### 🐛 Tırtıllar
 Besin toplayarak enerji biriktirirler. Belirli bir olgunluğa ulaştıklarında koza moduna geçerek başkalaşım (kelebeğe dönüşüm öncesi) sürecini başlatırlar.
 
 ![Tırtıl Görseli](images/caterpillar.png)
-*Böcek mekaniği*
 
 ### 🦅 Kuşlar
 Hava avcısıdırlar. Kertenkeleleri görüş alanına girdikleri an yüksek hızla avlar ve beslenmek üzere yuvalarına götürürler.
 
 ![Kuş Görseli](images/bird.png)
-*Kuş mekaniği*
 
 ### 🕷️ Örümcekler
 Pusu kuran yer avcılarıdır. Görüş alanlarına giren karınca veya tırtılları takip ederek temas anında avlarlar.
 
 ![Örümcek Görseli](images/spider.png)
-*Böcek mekaniği*
 
 ### 🦎 Kertenkeleler
 Hem av hem avcıdırlar. Böceklerle beslenirken, kendilerini avlamaya çalışan kuşlardan kaçmak için simetrik kaçış manevraları yaparlar.
 
 ![Kertenkele Görseli](images/lizard.png)
-*Sürüngen mekaniği*
 
 ---
 
